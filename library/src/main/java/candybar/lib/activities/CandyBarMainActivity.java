@@ -78,6 +78,7 @@ import candybar.lib.applications.CandyBarApplication;
 import candybar.lib.databases.Database;
 import candybar.lib.fragments.AboutFragment;
 import candybar.lib.fragments.ApplyFragment;
+import candybar.lib.fragments.CustomIconsFragment;
 import candybar.lib.fragments.FAQsFragment;
 import candybar.lib.fragments.HomeFragment;
 import candybar.lib.fragments.IconsBaseFragment;
@@ -838,6 +839,7 @@ public abstract class CandyBarMainActivity extends AppCompatActivity implements
             else if (id == R.id.navigation_view_apply) mPosition = Extras.Tag.APPLY.idx;
             else if (id == R.id.navigation_view_icons) mPosition = Extras.Tag.ICONS.idx;
             else if (id == R.id.navigation_view_request) mPosition = Extras.Tag.REQUEST.idx;
+            else if (id == R.id.navigation_view_custom_icons) mPosition = Extras.Tag.CUSTOM_ICONS.idx;
             else if (id == R.id.navigation_view_wallpapers) mPosition = Extras.Tag.WALLPAPERS.idx;
             else if (id == R.id.navigation_view_presets) mPosition = Extras.Tag.PRESETS.idx;
             else if (id == R.id.navigation_view_settings) mPosition = Extras.Tag.SETTINGS.idx;
@@ -1011,6 +1013,9 @@ public abstract class CandyBarMainActivity extends AppCompatActivity implements
         } else if (position == Extras.Tag.REQUEST.idx) {
             mFragmentTag = Extras.Tag.REQUEST;
             return new RequestFragment();
+        } else if (position == Extras.Tag.CUSTOM_ICONS.idx) {
+            mFragmentTag = Extras.Tag.CUSTOM_ICONS;
+            return new CustomIconsFragment();
         } else if (position == Extras.Tag.WALLPAPERS.idx) {
             mFragmentTag = Extras.Tag.WALLPAPERS;
             return new WallpapersFragment();

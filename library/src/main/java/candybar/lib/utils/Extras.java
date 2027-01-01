@@ -28,6 +28,7 @@ public abstract class Extras {
         APPLY("apply"),
         ICONS("icons"),
         REQUEST("request"),
+        CUSTOM_ICONS("custom_icons"),
         WALLPAPERS("wallpapers"),
         PRESETS("presets"),
         SETTINGS("settings"),
